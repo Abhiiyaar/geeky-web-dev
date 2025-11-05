@@ -23,10 +23,34 @@ export default function Navbar() {
               Services
             </Link>
             <Link
+              href="#skills"
+              className="text-white/90 hover:text-white transition-colors"
+            >
+              Skills
+            </Link>
+            <Link
+              href="#about"
+              className="text-white/90 hover:text-white transition-colors"
+            >
+              About
+            </Link>
+            <Link
+              href="#portfolio"
+              className="text-white/90 hover:text-white transition-colors"
+            >
+              Portfolio
+            </Link>
+            <Link
+              href="#pricing"
+              className="text-white/90 hover:text-white transition-colors"
+            >
+              Pricing
+            </Link>
+            <Link
               href="#contact"
               className="text-white/90 hover:text-white transition-colors"
             >
-              Contact Us
+              Contact
             </Link>
           </div>
 
@@ -71,10 +95,34 @@ export default function Navbar() {
                 Services
               </Link>
               <Link
+                href="#skills"
+                className="text-white/90 hover:text-white transition-colors"
+              >
+                Skills
+              </Link>
+              <Link
+                href="#about"
+                className="text-white/90 hover:text-white transition-colors"
+              >
+                About
+              </Link>
+              <Link
+                href="#portfolio"
+                className="text-white/90 hover:text-white transition-colors"
+              >
+                Portfolio
+              </Link>
+              <Link
+                href="#pricing"
+                className="text-white/90 hover:text-white transition-colors"
+              >
+                Pricing
+              </Link>
+              <Link
                 href="#contact"
                 className="text-white/90 hover:text-white transition-colors"
               >
-                Contact Us
+                Contact
               </Link>
             </div>
           </div>
